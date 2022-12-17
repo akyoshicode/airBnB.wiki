@@ -1,4 +1,5 @@
-## Features:
+## Yonder: Clone of AirBnB
+#Features:
 Spots CRUD & Reviews CRUD
 
 # Scorecard:
