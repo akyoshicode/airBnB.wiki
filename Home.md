@@ -1,1 +1,1 @@
-Welcome to the airBnB wiki!
+Yonder: a clone of AirBnB
