@@ -1,4 +1,3 @@
-## Clone: AirBnB
 ## Features:
 ## Spots CRUD & Reviews CRUD
 
